@@ -92,3 +92,71 @@
 # Landing retirada (sep 2026): si llegó a publicarse, que no dé error 404.
 /masajes-malaga/*  /  301
 /masajes-malaga  /  301
+
+# --- fotos con nombre en inglés y en francés (23/12/2026) ---
+# Las páginas /en/ y /fr/ usan estas direcciones para salir en Google Imágenes en su idioma.
+# No hay copias: 200 = se sirve el archivo de la derecha. Si cambias esa foto, cambia en todos los idiomas.
+/en/photos/back-chiromassage-malaga.webp  /rituals/quiromasaje-espalda-malaga-centro.webp  200
+/en/photos/relaxing-back-massage-malaga.webp  /rituals/quiromasaje-relajante-espalda-malaga.webp  200
+/en/photos/relaxing-shoulder-massage-malaga.webp  /rituals/quiromasaje-relajante-hombros-malaga.webp  200
+/en/photos/sports-massage-shoulder-malaga.webp  /rituals/quiromasaje-deportivo-tecnica-hombro-malaga.webp  200
+/en/photos/sports-massage-leg-malaga.webp  /rituals/quiromasaje-deportivo-pierna-malaga.webp  200
+/en/photos/leg-massage-costa-del-sol.webp  /rituals/quiromasaje-piernas-costa-del-sol.webp  200
+/en/photos/holiday-leg-massage-malaga.webp  /rituals/quiromasaje-piernas-vacaciones-malaga.webp  200
+/en/photos/neck-massage-near-hotel-malaga.webp  /rituals/quiromasaje-cuello-cerca-hotel-malaga.webp  200
+/en/photos/massage-centre-reception-malaga.webp  /rituals/recepcion-centro-quiromasaje-malaga.webp  200
+/en/photos/massage-centre-malaga-city-centre.webp  /rituals/centro-quiromasaje-malaga-fachada.webp  200
+/en/photos/couples-massage-malaga.webp  /rituals/card-brisa.webp  200
+/en/photos/villa-massage-costa-del-sol.webp  /rituals/domicilio-hero.webp  200
+/en/photos/massage-table-pool-costa-del-sol.webp  /rituals/domicilio-cta.webp  200
+/en/photos/wedding-massage-costa-del-sol.webp  /rituals/boda-wellness-hero.webp  200
+/en/photos/outdoor-wedding-massage-costa-del-sol.webp  /rituals/evento-boda-masaje.webp  200
+/en/photos/vip-event-massage-costa-del-sol.webp  /rituals/evento-vip-masaje.webp  200
+/en/photos/vip-massage-events-poolside.webp  /rituals/card-vip-v2.webp  200
+/en/photos/osteopathy-abdominal-technique-malaga.webp  /servicios/osteopatia-tecnica-abdominal-centro-augusto-malaga.webp  200
+/en/photos/chiromassage-back-augusto-centre-malaga.webp  /servicios/quiromasaje-espalda-centro-augusto-malaga.webp  200
+/en/photos/foot-reflexology-malaga.webp  /servicios/reflexologia-podal-centro-augusto-malaga.webp  200
+/en/photos/neurotaping-malaga.webp  /servicios/neurotaping.webp  200
+/en/photos/kinesiology-muscle-test-malaga.webp  /servicios/kinesiologia-test-muscular-malaga.webp  200
+/en/photos/japanese-facial-lifting-malaga.webp  /servicios/lifting-facial-japones-centro-augusto-malaga.webp  200
+/en/photos/wood-therapy-malaga.webp  /servicios/maderoterapia-centro-augusto-malaga.webp  200
+/en/photos/brazilian-lymphatic-drainage-malaga.webp  /servicios/lipodrenaje-brasileno-centro-augusto-malaga.webp  200
+/en/photos/mam-metodo-augusto-session-malaga.webp  /servicios/mam-metodo-augusto-movimiento-octavio-malaga.webp  200
+/en/photos/pilates-malaga.webp  /servicios/pilates.webp  200
+/en/photos/personal-training-malaga.webp  /servicios/entrenamiento-personalizado-centro-augusto-malaga.webp  200
+/en/photos/auriculotherapy-malaga.webp  /servicios/auriculoterapia-centro-augusto-malaga.webp  200
+/en/photos/quantum-healing-malaga.webp  /servicios/sanacion-cuantica.webp  200
+/fr/photos/chiromassage-dos-malaga.webp  /rituals/quiromasaje-espalda-malaga-centro.webp  200
+/fr/photos/massage-relaxant-dos-malaga.webp  /rituals/quiromasaje-relajante-espalda-malaga.webp  200
+/fr/photos/massage-relaxant-epaules-malaga.webp  /rituals/quiromasaje-relajante-hombros-malaga.webp  200
+/fr/photos/massage-sportif-epaule-malaga.webp  /rituals/quiromasaje-deportivo-tecnica-hombro-malaga.webp  200
+/fr/photos/massage-sportif-jambe-malaga.webp  /rituals/quiromasaje-deportivo-pierna-malaga.webp  200
+/fr/photos/massage-jambes-costa-del-sol.webp  /rituals/quiromasaje-piernas-costa-del-sol.webp  200
+/fr/photos/massage-jambes-vacances-malaga.webp  /rituals/quiromasaje-piernas-vacaciones-malaga.webp  200
+/fr/photos/massage-cou-pres-hotel-malaga.webp  /rituals/quiromasaje-cuello-cerca-hotel-malaga.webp  200
+/fr/photos/accueil-centre-massage-malaga.webp  /rituals/recepcion-centro-quiromasaje-malaga.webp  200
+/fr/photos/centre-massage-malaga-centre-ville.webp  /rituals/centro-quiromasaje-malaga-fachada.webp  200
+/fr/photos/massage-en-couple-malaga.webp  /rituals/card-brisa.webp  200
+/fr/photos/massage-villa-costa-del-sol.webp  /rituals/domicilio-hero.webp  200
+/fr/photos/table-massage-piscine-costa-del-sol.webp  /rituals/domicilio-cta.webp  200
+/fr/photos/massage-mariage-costa-del-sol.webp  /rituals/boda-wellness-hero.webp  200
+/fr/photos/massage-plein-air-mariage-costa-del-sol.webp  /rituals/evento-boda-masaje.webp  200
+/fr/photos/massage-evenement-vip-costa-del-sol.webp  /rituals/evento-vip-masaje.webp  200
+/fr/photos/evenements-massage-vip-piscine.webp  /rituals/card-vip-v2.webp  200
+/fr/photos/osteopathie-technique-abdominale-malaga.webp  /servicios/osteopatia-tecnica-abdominal-centro-augusto-malaga.webp  200
+/fr/photos/chiromassage-dos-centre-augusto-malaga.webp  /servicios/quiromasaje-espalda-centro-augusto-malaga.webp  200
+/fr/photos/reflexologie-plantaire-malaga.webp  /servicios/reflexologia-podal-centro-augusto-malaga.webp  200
+/fr/photos/neurotaping-malaga.webp  /servicios/neurotaping.webp  200
+/fr/photos/kinesiologie-test-musculaire-malaga.webp  /servicios/kinesiologia-test-muscular-malaga.webp  200
+/fr/photos/lifting-facial-japonais-malaga.webp  /servicios/lifting-facial-japones-centro-augusto-malaga.webp  200
+/fr/photos/maderotherapie-malaga.webp  /servicios/maderoterapia-centro-augusto-malaga.webp  200
+/fr/photos/drainage-lymphatique-bresilien-malaga.webp  /servicios/lipodrenaje-brasileno-centro-augusto-malaga.webp  200
+/fr/photos/seance-mam-metodo-augusto-malaga.webp  /servicios/mam-metodo-augusto-movimiento-octavio-malaga.webp  200
+/fr/photos/pilates-malaga.webp  /servicios/pilates.webp  200
+/fr/photos/coaching-sportif-malaga.webp  /servicios/entrenamiento-personalizado-centro-augusto-malaga.webp  200
+/fr/photos/auriculotherapie-malaga.webp  /servicios/auriculoterapia-centro-augusto-malaga.webp  200
+/fr/photos/soin-quantique-malaga.webp  /servicios/sanacion-cuantica.webp  200
+
+# fotos que han cambiado de nombre (el anterior no decía lo que se ve)
+/rituals/quiromasaje-deportivo-espalda-malaga.webp  /rituals/quiromasaje-deportivo-tecnica-hombro-malaga.webp  301
+/rituals/quiromasaje-deportivo-hombro-malaga.webp  /rituals/quiromasaje-deportivo-pierna-malaga.webp  301

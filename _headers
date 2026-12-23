@@ -16,6 +16,12 @@
 /servicios/*
   Cache-Control: public, max-age=604800
 
+/en/photos/*
+  Cache-Control: public, max-age=604800
+
+/fr/photos/*
+  Cache-Control: public, max-age=604800
+
 /video1.mp4
   Cache-Control: public, max-age=604800
 
