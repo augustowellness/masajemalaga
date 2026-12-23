@@ -904,8 +904,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://masajemalaga.es/masaje-cerca-de-malaga/"/>
     <video:video>
       <video:thumbnail_loc>https://masajemalaga.es/rituals/sesion-centro-augusto-malaga.webp</video:thumbnail_loc>
-      <video:title>Séance pour le dos au centre augusto de Málaga</video:title>
-      <video:description>Courte vidéo d'une séance de techniques manuelles sur le dos au centre augusto, au centre-ville de Málaga, client allongé sur le ventre.</video:description>
+      <video:title>Séance pour le dos au centre augusto de Malaga</video:title>
+      <video:description>Courte vidéo d'une séance de techniques manuelles sur le dos au centre augusto, au centre-ville de Malaga, client allongé sur le ventre.</video:description>
       <video:content_loc>https://masajemalaga.es/rituals/sesion-centro-augusto-malaga.mp4?v=2</video:content_loc>
       <video:duration>8</video:duration>
       <video:publication_date>2026-12-17T19:09:00+01:00</video:publication_date>
@@ -1503,16 +1503,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://masajemalaga.es/"/>
     <video:video>
       <video:thumbnail_loc>https://masajemalaga.es/video-centro-augusto-malaga.jpg</video:thumbnail_loc>
-      <video:title>Massage et techniques manuelles au centre augusto de Málaga</video:title>
-      <video:description>Vidéo de 18 secondes de séances réelles au centre augusto de Málaga : chiromassage du dos, lifting facial japonais, madérothérapie et réflexologie plantaire.</video:description>
+      <video:title>Massage et techniques manuelles au centre augusto de Malaga</video:title>
+      <video:description>Vidéo de 18 secondes de séances réelles au centre augusto de Malaga : chiromassage du dos, lifting facial japonais, madérothérapie et réflexologie plantaire.</video:description>
       <video:content_loc>https://masajemalaga.es/video-centro-augusto-malaga.mp4</video:content_loc>
       <video:duration>18</video:duration>
       <video:publication_date>2026-12-17T19:09:00+01:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://masajemalaga.es/servicios/entrenamiento-cuerda-centro-augusto-malaga.webp</video:thumbnail_loc>
-      <video:title>Coaching sportif à Málaga : montée à la corde</video:title>
-      <video:description>Courte vidéo de coaching sportif au centre augusto de Málaga : montée à la corde avec un coach à côté.</video:description>
+      <video:title>Coaching sportif à Malaga : montée à la corde</video:title>
+      <video:description>Courte vidéo de coaching sportif au centre augusto de Malaga : montée à la corde avec un coach à côté.</video:description>
       <video:content_loc>https://masajemalaga.es/servicios/entrenamiento-cuerda-centro-augusto-malaga.mp4?v=2</video:content_loc>
       <video:duration>9</video:duration>
       <video:publication_date>2026-12-17T19:09:00+01:00</video:publication_date>
@@ -1790,7 +1790,7 @@
   </url>
   <url>
     <loc>https://masajemalaga.es/fr/entreprises-partenaires/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://masajemalaga.es/empresas-colaboradoras/"/>
