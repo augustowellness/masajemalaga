@@ -433,6 +433,8 @@
 
   var LANG = detectLang();
   var T = I18N[LANG];
+  /* nombre de los dos botones para lectores de pantalla: [cerrar, enviar] */
+  var BOT = { es: ['Cerrar', 'Enviar'], en: ['Close', 'Send'], fr: ['Fermer', 'Envoyer'], it: ['Chiudi', 'Invia'], nl: ['Sluiten', 'Versturen'], pl: ['Zamknij', 'Wyślij'], pt: ['Fechar', 'Enviar'] }[LANG];
 
   function fmt(str) {
     return str
@@ -512,13 +514,13 @@
           '<div class="mmbot-head-name">' + escapeHtml(T.name) + '</div>' +
           '<div class="mmbot-head-status"><span class="mmbot-dot"></span>' + escapeHtml(T.status) + '</div>' +
         '</div>' +
-        '<button class="mmbot-close" aria-label="Cerrar">' + ICON_CLOSE + '</button>' +
+        '<button class="mmbot-close" aria-label="' + BOT[0] + '">' + ICON_CLOSE + '</button>' +
       '</div>' +
       '<div class="mmbot-log" role="log" aria-live="polite"></div>' +
       '<div class="mmbot-actions"></div>' +
       '<form class="mmbot-form">' +
         '<input class="mmbot-input" type="text" autocomplete="off" placeholder="' + escapeHtml(T.placeholder) + '" aria-label="' + escapeHtml(T.placeholder) + '">' +
-        '<button class="mmbot-send" type="submit" aria-label="Enviar">' + ICON_SEND + '</button>' +
+        '<button class="mmbot-send" type="submit" aria-label="' + BOT[1] + '">' + ICON_SEND + '</button>' +
       '</form>' +
       '<div class="mmbot-foot">' + escapeHtml(T.foot) + '</div>';
 
