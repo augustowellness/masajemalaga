@@ -4031,22 +4031,47 @@
 </style>
 <style id="bf-css">.bf{background:#163A36;color:#fff;text-align:center;font-weight:600;font-size:.95rem;line-height:1.35;position:relative;z-index:60}.bf a{display:block;padding:10px 18px;color:#fff!important;text-decoration:none}.bf b{font-weight:800;color:#E3C27A}.bf span{white-space:nowrap;text-decoration:underline;text-decoration-color:#C29E52;text-underline-offset:3px;margin-left:6px}@media(max-width:600px){.bf{font-size:.85rem}.bf a{padding:9px 14px}}</style>
 <style>
-/* Selector de idioma ES / EN / FR: arriba a la izquierda en todas las páginas */
-.idi-bar{padding:10px 0 8px}
-.idi{display:inline-flex;padding:3px;border-radius:999px;background:#fff;border:1px solid rgba(22,58,54,.22);text-align:left}
-.idi a{display:grid;place-items:center;min-width:42px;min-height:30px;padding:0 11px;border-radius:999px;color:#163A36;text-decoration:none;font:600 13px/1 Jost,system-ui,sans-serif;letter-spacing:.06em;cursor:pointer}
+/* Selector de idioma ES / EN / FR: arriba del todo a la derecha, sin fila propia (25/12/2026) */
+.idi{display:inline-flex;padding:2px;border-radius:999px;background:#fff;border:1px solid rgba(22,58,54,.22);text-align:left}
+.idi a{display:grid;place-items:center;min-width:32px;min-height:30px;padding:0 6px;border-radius:999px;color:#163A36;text-decoration:none;font:600 12.5px/1 Jost,system-ui,sans-serif;letter-spacing:.06em;cursor:pointer}
 .idi a[aria-current]{background:#163A36;color:#F8F1DF}
 .idi a:focus-visible{outline:3px solid #C2A15C;outline-offset:2px}
-.idi-sobre{position:relative;z-index:3;width:100%;padding:16px clamp(32px,11vw,240px) 0}
-.idi-sobre .idi{background:rgba(16,32,28,.5);border-color:rgba(255,255,255,.55)}
-.idi-sobre .idi a{color:#fff}
-.idi-sobre .idi a[aria-current]{background:#fff;color:#163A36}
-.idi-sobre + .video-hero-nav{padding-top:14px}
-.idi-nav{background:rgba(246,241,230,.92)}
-.idi-legal{background:#163A36;padding:10px 20px 0}
-.idi-legal .idi{border-color:transparent}
-@media (max-width:1024px){.idi-sobre{padding:14px clamp(24px,5vw,64px) 0}}
-@media (max-width:640px){.idi-sobre{padding:12px clamp(18px,5vw,48px) 0}.idi-sobre + .video-hero-nav{padding-top:4px}}
+/* portadas: va dentro de la franja de arriba (.sup), con los estilos del aviso de Airbnb */
+/* páginas interiores: se superpone a la esquina de arriba a la derecha de la cabecera, encima de las banderas */
+.idi-bar{position:relative;z-index:21;height:0}
+.idi-nav .wrap{position:relative;height:0}
+.idi-nav .idi{position:absolute;top:6px;right:32px}
+.idi-nav + .nav .nav-lang-row{align-self:flex-start;margin-top:38px}
+/* página legal: a la derecha de «Volver a la web» */
+.idi-legal .idi{position:absolute;top:10px;right:16px;border-color:transparent}
+/* tabletas (641 a 960 px): por defecto, una fila fina propia… */
+@media (min-width:641px) and (max-width:960px){
+  .idi-nav{height:auto;background:rgba(246,241,230,.92)}
+  .idi-nav .wrap{height:auto;display:flex;justify-content:flex-end;padding-top:8px}
+  .idi-nav .idi{position:static}
+  .idi-nav + .nav .nav-lang-row{align-self:center;margin-top:0}
+}
+/* …y, si el navegador sabe mirar dentro de la cabecera, sin fila propia: con «Volver» la cabecera ocupa dos filas
+   y el selector va al final de la segunda, junto a las banderas; sin «Volver», encima de las banderas como en ordenador */
+@supports selector(:has(a)){
+  @media (min-width:641px) and (max-width:960px){
+    .idi-nav{height:0;background:none}
+    .idi-nav .wrap{height:0;display:block;padding-top:0}
+    .idi-nav .idi{position:absolute}
+    .idi-nav + .nav:not(:has(.nav-back)) .nav-lang-row{align-self:flex-start;margin-top:38px}
+    .idi-nav:has(+ .nav .nav-back) .idi{top:calc(clamp(40px,9vw,92px) + 16px)}
+    .idi-nav + .nav:has(.nav-back) .nav-lang-row{flex-basis:100%;justify-content:flex-start}
+  }
+}
+@media (max-width:640px){
+  .idi-nav .idi{top:16px;right:16px}
+  .idi-nav + .nav .nav-lang-row{align-self:center;margin-top:0}
+  .idi-legal + .legal-nav{text-align:left}
+}
+@media (max-width:380px){.idi a{min-width:28px;padding:0 4px;font-size:11.5px}}
+@media (max-width:350px){ /* pantallas muy estrechas: una fila fina propia, para no pisar el logotipo */
+  .idi-nav{height:auto;background:rgba(246,241,230,.92)}.idi-nav .wrap{height:auto;display:flex;justify-content:flex-end;padding-top:8px}.idi-nav .idi{position:static}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Massage en manuele technieken in het augusto-centrum in Málaga", "description": "Video van 18 seconden met echte sessies in het augusto-centrum in Málaga: rugmassage, Japanse gezichtslifting, houttherapie en voetreflexologie.", "thumbnailUrl": "https://masajemalaga.es/video-centro-augusto-malaga.jpg", "uploadDate": "2026-12-17T19:09:00+01:00", "duration": "PT18S", "contentUrl": "https://masajemalaga.es/video-centro-augusto-malaga.mp4", "publisher": {"@type": "Organization", "name": "Masajemalaga", "url": "https://masajemalaga.es/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Personal training in Málaga: touwklimmen", "description": "Korte video van personal training in het augusto-centrum in Málaga: touwklimmen met een coach erbij.", "thumbnailUrl": "https://masajemalaga.es/servicios/entrenamiento-cuerda-centro-augusto-malaga.webp", "uploadDate": "2026-12-17T19:09:00+01:00", "duration": "PT9S", "contentUrl": "https://masajemalaga.es/servicios/entrenamiento-cuerda-centro-augusto-malaga.mp4?v=2", "publisher": {"@type": "Organization", "name": "Masajemalaga", "url": "https://masajemalaga.es/"}}</script>
@@ -4133,9 +4158,23 @@ header.video-hero .video-hero-btns .video-hero-btn:nth-child(4){animation-delay:
   }
 
 /* 25/12/2026: aviso de Airbnb (franja y bloque) */
-.ab-fr{display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:8px 14px;box-sizing:border-box;background:#A3C3C9;color:#12322E;font-size:15px;line-height:1.25;text-decoration:none;text-align:center;position:relative;z-index:5}
-.ab-fr:hover span,.ab-fr:focus-visible span{text-decoration:underline;text-underline-offset:4px}
-.ab-fr svg{flex:0 0 auto}.ab-fr i{font-style:normal}
+.sup-ab{background:#A3C3C9;color:#12322E;position:relative;z-index:5}
+.sup-ab .sup-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;height:auto;min-height:46px;padding-block:4px;box-sizing:border-box}
+.ab-fr{display:inline-flex;align-items:center;gap:7px;min-width:0;justify-self:start;min-height:36px;color:inherit;font-size:clamp(12.5px,3.5vw,14px);line-height:1.2;text-decoration:none;text-align:left}
+.ab-fr span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ab-fr svg{flex:0 0 auto;width:16px;height:16px}.ab-fr i{font-style:normal;display:none}
+@media(max-width:370px){.ab-fr svg{display:none}}
+@media(min-width:900px){
+  .sup-ab .sup-in{grid-template-columns:1fr auto 1fr}
+  .ab-fr{grid-column:2;justify-self:center;gap:9px;font-size:15px}
+  .ab-fr span{text-decoration:none}.ab-fr:hover span,.ab-fr:focus-visible span{text-decoration:underline}
+  .ab-fr svg{width:18px;height:18px}.ab-fr i{display:inline}
+  .sup-ab .idi{grid-column:3;justify-self:end}
+}
+.sup-ab .sup-in{padding-inline:clamp(32px,11vw,240px)}
+.sup-ab .idi{background:rgba(255,255,255,.62);border-color:rgba(18,50,46,.3)}
+@media(max-width:1024px){.sup-ab .sup-in{padding-inline:clamp(24px,5vw,64px)}}
+@media(max-width:640px){.sup-ab .sup-in{padding-inline:clamp(18px,5vw,48px)}}
 section.ab-sec{padding:10px 0 54px;background:transparent;scroll-margin-top:70px}
 .ab-caja{max-width:1180px;margin:0 auto;box-sizing:border-box;width:calc(100% - 36px);border-radius:24px;background:#163A36;color:#ffffff;padding:34px 26px 26px;text-align:left}
 .ab-caja .ab-ey{margin:0 0 8px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;opacity:.8;color:inherit}
@@ -4152,13 +4191,12 @@ section.ab-sec{padding:10px 0 54px;background:transparent;scroll-margin-top:70px
 </head>
 <body>
 
-  <!--airbnb-franja--><a class="ab-fr" href="#airbnb"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.8 15.2l2.2 2.2 4.4-4.4"/></svg><span>Binnenkort ook te boeken via Airbnb</span><i aria-hidden="true">→</i></a><!--/airbnb-franja-->
+  <div class="sup sup-ab"><div class="sup-in"><!--airbnb-franja--><a class="ab-fr" href="#airbnb"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8.8 15.2l2.2 2.2 4.4-4.4"/></svg><span>Binnenkort te boeken via Airbnb</span><i aria-hidden="true">→</i></a><!--/airbnb-franja--><nav class="idi" aria-label="Idioma / Language / Langue"><a href="/" hreflang="es" lang="es" title="Español">ES</a><a href="/en/" hreflang="en" lang="en" title="English">EN</a><a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a></nav></div></div>
   <header class="video-hero" id="top">
     <video class="video-hero-bg" id="heroBgVideo" autoplay muted loop playsinline poster="/video-centro-augusto-malaga.jpg" aria-label="Massage en manuele technieken in het augusto-centrum in Málaga">
       <source src="/video-centro-augusto-malaga.mp4" type="video/mp4">
     </video>
     <div class="video-hero-overlay"></div>
-    <div class="idi-bar idi-sobre"><nav class="idi" aria-label="Idioma / Language / Langue"><a href="/" hreflang="es" lang="es" title="Español">ES</a><a href="/en/" hreflang="en" lang="en" title="English">EN</a><a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a></nav></div>
     <div class="video-hero-nav">
       <a class="logo" href="#top"><img class="logo-img" src="../logo-nav.webp" alt="Masajemalaga" width="520" height="178"></a>
       <div class="nav-right">
